@@ -96,8 +96,9 @@
 
 | 主线 | 当前阶段 | 判据（可核查） | 下一步 |
 |---|---|---|---|
-| 理论线 | 形式化收敛期 | 小核心可编译；`#print axioms` 仅 `propext` / `Classical.choice` / `Quot.sound`；CNF 结构性整改未闭环 | 反例优先于新增模块 |
+| 理论线 | 形式化收敛期 | 小核心可编译；CHSH 核心与跨模块接口的 `#print axioms` 仅 `propext` / `Classical.choice` / `Quot.sound`；CNF 结构性整改未闭环 | 反例优先于新增模块 |
 | 工程线 | 无界面化完成 → 组织内核接入 | 页面 / Vite / Electron 已移除；457 个操作已登记；任务感知组织内核仅交付 API 与界面契约，未宣称新前端页面 | 端到端验证与新前端页面 |
+| 卫星层 | 各自独立运行 | garden-ecosystem 主花园桥接已合并、真实 Lean 4.35.0 接入；observer-method-gardener 49 张方法卡；frontier-breakthrough 59 个阶段报告 | 保持与枢纽解耦 |
 | 证据层 | 可审计快照 | 11 个组件 + SHA-256 快照；107 帖 / 2103 图已登记 | widgets 线上部署 |
 | 在线服务 | API 生产可用 | Vercel Production 2026-11-26；根路径 `status: ok` | 稳定性观测 |
 
