@@ -6,7 +6,7 @@
 
 理论线 `TOE-SYLVA → PFE` ｜ 工程线 `BloomBloomGarden + 4 个卫星仓`
 
-**7 个公开仓库 · 1 个在线 API · 0 个已完成的万物理论**
+**7 业务仓 + 2 治理仓（门户、evidence-schema）= 9 · 1 个在线 API · 0 个已完成的万物理论**
 
 [30 秒导航](#nav) · [双主线地图](#map) · [七仓索引](#repos) · [在线入口](#online) · [当前阶段](#stage)
 
@@ -71,7 +71,16 @@
 | L2 | [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) | 千界花园开放方法卡包：49 张方法卡 + 公开账号审查 | ![Python](https://img.shields.io/github/languages/top/yimeng2026/observer-method-gardener) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-18 |
 | L2 | [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 前沿共生计划：全球 AI for Science 目录、证据分级与可复现验证 | ![Python](https://img.shields.io/github/languages/top/yimeng2026/frontier-breakthrough) | ![maintained](https://img.shields.io/badge/status-maintained-yellow) | 2026-11-09 |
 
-**规模参考**：TOE-SYLVA 146,066 个跟踪文件 / 142,316 个 Lean 文件（生成模块不计入理论规模）；PFE 含 v1–v18 工程堆栈与 80+ 理论框架沙盒；BloomBloomGarden 已登记 457 个操作；frontier-breakthrough 有 361 节点 / 1091 条边的证据图谱。
+**规模参考**：TOE-SYLVA 146,066 个跟踪文件，人工策划核心约 22,400 个 .lean，批量生成模块不计入理论规模；PFE 含 v1–v18 工程堆栈与 80+ 理论框架沙盒；BloomBloomGarden 已登记 457 个操作；frontier-breakthrough 有 361 节点 / 1091 条边的证据图谱。
+
+### 治理层（2 个）
+
+> 治理仓不计入业务主线：门户只承载索引与入口，evidence-schema 只定义证据标准；二者均不参与理论线 / 工程线的运行。
+
+| 层级 | 仓库 | 一句话定位 | 语言 | 状态 | 最近更新 |
+|---|---|---|---|---|---|
+| G0 | [yimeng2026/yimeng2026](https://github.com/yimeng2026/yimeng2026) | 账户门户：双主线地图、仓库索引、在线入口与当前阶段（本页） | Markdown | 活跃 | 2026-11-26 |
+| G1 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 全生态证据标准的单一事实源：只放规范与校验器，不放业务代码 | Python | 活跃 | 2026-11-26 |
 
 ---
 
@@ -81,9 +90,9 @@
 | 入口 | 地址 | 状态 | 说明 |
 |---|---|---|---|
 | 花园 Vercel 站点 | **https://bloombloomgarden.vercel.app** | 🟢 生产可用 | 无界面研究 API。2026-11-27 实测根路径返回 `status: "ok"`、`mode: "headless-kimi"`、`interface: "api-only"`；根路径公开可读，控制/研究接口需 `Authorization: Bearer` 令牌 |
-| widgets 静态画廊 | **待补** | 🟠 未部署 | 仓库含 11 个组件与 `index.html`，但无 GitHub Pages、无 Vercel 部署记录、无任何线上地址；本地预览：`npm run dev -- --host 127.0.0.1 --port 7100` → `http://localhost:7100/` |
+| widgets 静态画廊 | **待补** | 🟠 未部署 | 仓库含 11 个组件与 `index.html`。2026-11-27 复核：GitHub Pages API 返回 404、Deployments 为 0 条、仓库树无 `vercel.json` / `CNAME`、仅 `.github/workflows/ci.yml`；候选地址 `garden-widgets.vercel.app` 与 `yimeng2026.github.io/garden-widgets` 均无法打开，故无线上地址。本地预览：`npm run dev -- --host 127.0.0.1 --port 7100` → `http://localhost:7100/` |
 
-> **地址来源与边界**：Vercel 地址取自 `bloombloomgarden` 仓库的 homepage 字段与 Production 部署记录（README 未列，故在此注明）；widgets 仓库查不到线上地址，按规则标注「待补」，不编造。
+> **地址来源与边界**：Vercel 地址取自 `bloombloomgarden` 仓库的 homepage 字段与 Production 部署记录（README 未列，故在此注明）；widgets 仓库经 Pages API（404）、Deployments API（0 条）、仓库树（无 `vercel.json` / `CNAME`）与候选域名实测复核，均无线上地址，按规则标注「待补」，不编造。
 >
 > 自查：`curl -s https://bloombloomgarden.vercel.app/ | jq -r .status` 应返回 `ok`。
 
