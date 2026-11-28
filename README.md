@@ -21,7 +21,7 @@
 |---|---|---|
 | 这个账户在做什么 | 研究万物理论（TOE-SYLVA）及其工程化（PFE），并自建一套无界面、可审计的科研基础设施（BloomBloomGarden） | [双主线地图](#map) |
 | 从哪里进入 | 先看在线 API 是否活着；再从「理论总纲」或「工程枢纽」二选一读 README | [在线入口](#online) |
-| 哪个仓库是活的 | 工程枢纽 `bloombloomgarden`（2026-11-26 生产部署）；理论总纲 `TOE-SYLVA`（2026-11-10 提交，维护中） | [九仓索引](#repos) |
+| 哪个仓库是活的 | 工程枢纽 `bloombloomgarden`（2026-11-28 推送）；理论总纲 `TOE-SYLVA`（2026-11-28 推送，活跃） | [九仓索引](#repos) |
 
 ---
 
@@ -63,13 +63,13 @@
 
 | 层级 | 仓库 | 一句话定位 | 语言 | 状态 | 最近更新 |
 |---|---|---|---|---|---|
-| L0 | [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 可审查的数学物理与形式化研究工程；不是已完成的万物理论 | ![Lean](https://img.shields.io/github/languages/top/yimeng2026/TOE-SYLVA) | ![maintained](https://img.shields.io/badge/status-maintained-yellow) | 2026-11-10 |
+| L0 | [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 可审查的数学物理与形式化研究工程；不是已完成的万物理论 | ![Lean](https://img.shields.io/github/languages/top/yimeng2026/TOE-SYLVA) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-28 |
 | L1 | [PFE](https://github.com/yimeng2026/PFE) | TOE-SYLVA 的工程应用：精密拟合、数值验证与自主研究代理 | ![Lean](https://img.shields.io/github/languages/top/yimeng2026/PFE) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-26 |
-| L1 | [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | **工程枢纽**：Kimi 驱动的无界面研究 API + Express 编排后端 | ![TypeScript](https://img.shields.io/github/languages/top/yimeng2026/bloombloomgarden) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-26 |
-| L2 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 花园生态适配层：可靠性、世界状态、评测与证据接口（Python 标准库） | ![Python](https://img.shields.io/github/languages/top/yimeng2026/garden-ecosystem) | ![maintained](https://img.shields.io/badge/status-maintained-yellow) | 2026-11-12 |
-| L2 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 11 个可审计研究组件与静态证据快照画廊 | ![HTML](https://img.shields.io/github/languages/top/yimeng2026/garden-widgets) | ![maintained](https://img.shields.io/badge/status-maintained-yellow) | 2026-11-06 |
-| L2 | [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) | 千界花园开放方法卡包：49 张方法卡 + 公开账号审查 | ![Python](https://img.shields.io/github/languages/top/yimeng2026/observer-method-gardener) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-26 |
-| L2 | [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 前沿共生计划：全球 AI for Science 目录、证据分级与可复现验证 | ![Python](https://img.shields.io/github/languages/top/yimeng2026/frontier-breakthrough) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-26 |
+| L1 | [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | **工程枢纽**：Kimi 驱动的无界面研究 API + Express 编排后端 | ![TypeScript](https://img.shields.io/github/languages/top/yimeng2026/bloombloomgarden) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-28 |
+| L2 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 花园生态适配层：可靠性、世界状态、评测与证据接口（Python 标准库） | ![Python](https://img.shields.io/github/languages/top/yimeng2026/garden-ecosystem) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-28 |
+| L2 | [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 11 个可审计研究组件与静态证据快照画廊 | ![HTML](https://img.shields.io/github/languages/top/yimeng2026/garden-widgets) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-28 |
+| L2 | [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) | 千界花园开放方法卡包：49 张方法卡 + 公开账号审查 | ![Python](https://img.shields.io/github/languages/top/yimeng2026/observer-method-gardener) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-28 |
+| L2 | [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 前沿共生计划：全球 AI for Science 目录、证据分级与可复现验证 | ![Python](https://img.shields.io/github/languages/top/yimeng2026/frontier-breakthrough) | ![active](https://img.shields.io/badge/status-active-brightgreen) | 2026-11-28 |
 
 **规模参考**：TOE-SYLVA 跟踪文件 146,072 / .lean 142,316 / 批量 140,930（SYLVA_Proven* 119,864 + 域编号 21,066）/ 人工策划 .lean 1,386（手写核心约 456）；批量生成模块不计入理论规模。PFE 含 v1–v18 工程堆栈与 80+ 理论框架沙盒；BloomBloomGarden 已登记 457 个操作；frontier-breakthrough 有 361 节点 / 1091 条边的证据图谱。
 
@@ -79,7 +79,7 @@
 
 | 层级 | 仓库 | 一句话定位 | 语言 | 状态 | 最近更新 |
 |---|---|---|---|---|---|
-| G0 | [yimeng2026/yimeng2026](https://github.com/yimeng2026/yimeng2026) | 账户门户：双主线地图、仓库索引、在线入口与当前阶段（本页） | Markdown | 活跃 | 2026-11-26 |
+| G0 | [yimeng2026/yimeng2026](https://github.com/yimeng2026/yimeng2026) | 账户门户：双主线地图、仓库索引、在线入口与当前阶段（本页） | Markdown | 活跃 | 2026-11-28 |
 | G1 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 全生态证据标准的单一事实源：只放规范与校验器，不放业务代码 | Python | 活跃 | 2026-11-26 |
 
 ---
