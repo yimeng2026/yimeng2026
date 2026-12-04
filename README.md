@@ -6,7 +6,7 @@
 
 地基线 `TOE-SYLVA → PFE / FLORA` ｜ 工程线 `BloomBloomGarden + 4 个 L2 卫星仓`
 
-**8 业务仓 + 2 治理仓（门户、evidence-schema）= 10 · 1 个在线 API · 0 个已完成的万物理论**
+**8 业务仓 + 2 治理仓（门户、evidence-schema）+ 1 审计工程原型（sylva-ctia，命脉 A 宿主）= 11 · 1 个在线 API · 0 个已完成的万物理论**
 
 > 依**合成不完备学说（SID）**：一个既「统一一切」又「自洽可审」的万物理论**不在可达集内**。这不是失败，而是本研究纲领的**边界条件**——故目标从「证明 TOE」改为「为每条候选统一桥出具**定理 + 命名残差 + 收讫人**」。
 
@@ -23,7 +23,7 @@
 |---|---|---|
 | 这个账户在做什么 | 为跨域科学断言建立「可判定裁决 + 不完备证书」的形式地基（TOE-SYLVA），做其工程化（PFE）与生化新枝（FLORA），并自建一套无界面、可审计的科研基础设施（BloomBloomGarden） | [双主线地图](#map) |
 | 从哪里进入 | 先看在线 API 是否活着；再从「形式地基」或「工程枢纽」二选一读 README | [在线入口](#online) |
-| 哪个仓库是活的 | 工程枢纽 `bloombloomgarden`（2026-11-28 推送）；形式地基 `TOE-SYLVA`（2026-11-28 推送）；生化新枝 `FLORA`（2026-12-02 新建） | [十仓索引](#repos) |
+| 哪个仓库是活的 | 工程枢纽 `bloombloomgarden`（2026-11-28 推送）；形式地基 `TOE-SYLVA`（2026-11-28 推送）；生化新枝 `FLORA`（2026-12-02 新建）；审计工程原型 `sylva-ctia`（2026-12-04 新建，命脉 A 宿主，本机可跑） | [十仓索引](#repos) |
 
 ---
 
@@ -101,6 +101,7 @@
 |---|---|---|---|---|---|
 | G0 | [yimeng2026/yimeng2026](https://github.com/yimeng2026/yimeng2026) | 账户门户：双主线地图、SID 北极星、仓库索引、在线入口与当前阶段（本页） | Markdown | 活跃 | 2026-12-02 |
 | G1 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 全生态证据标准的单一事实源：五级量表 + SID 第 8 号规范，只放规范与校验器 | Python | 活跃 | 2026-11-26 |
+| G1·宿主 | [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) | **命脉 A（evidence-schema 审计脊柱）的工程原型宿主**：RIA 混杂控制 + 可证伪 + 多模型在线编排的可展示实现（本机可跑：RBAC/hash 链审计、EuropePMC 全文 CARMA、CrossRef 交叉核对、基率分诊）；停在研究原型，不深挖合规产品 | Python | 活跃 | 2026-12-04 |
 
 ---
 
@@ -127,7 +128,7 @@
 | 工程线 | 无界面化完成 → 组织内核接入 | 页面 / Vite / Electron 已移除；457 个操作已登记；任务感知组织内核仅交付 API 与界面契约 | 端到端验证与新前端页面 |
 | 生化新枝 | FLORA v0.1 契约层 | TOE 契约 Lean 编译通过 0 sorry；pilot C1 ≫ C2；引擎级 A/B 待真模型（Colab Boltz-2） | 真引擎可证伪性证明 |
 | 卫星层 | 各自独立运行 | garden-ecosystem 桥接已合并、真实 Lean 接入；observer 49 卡；frontier 59 阶段报告 | 保持与枢纽解耦 |
-| 证据层 | 可审计快照 + SID | 11 组件 + SHA-256；SID 第 8 号规范 + 门禁 selftest 10/10 | 把默认 Suspended / 反抹除 / 反偷换接入 CI |
+| 证据层 | 可审计快照 + SID + **CTIA 审计原型** | 11 组件 + SHA-256；SID 第 8 号规范 + 门禁 selftest 10/10；`sylva-ctia` 本机可跑（期刊内 AUC 0.674、RBAC/hash 审计、多模型编排、全文 CARMA、CrossRef 交叉核对） | 把默认 Suspended / 反抹除 / 反偷换接入 CI；CTIA 保持可展示研究原型 |
 
 ---
 
@@ -147,6 +148,6 @@
 
 <div align="center">
 
-**yimeng2026** · 地基线 `TOE-SYLVA → PFE / FLORA` · 工程线 `BloomBloomGarden` + 4 个 L2 卫星仓 · 方法论：合成不完备学说 (SID)
+**yimeng2026** · 地基线 `TOE-SYLVA → PFE / FLORA` · 工程线 `BloomBloomGarden` + 4 个 L2 卫星仓 · 审计工程原型 `sylva-ctia`（命脉 A 宿主） · 方法论：合成不完备学说 (SID)
 
 </div>
